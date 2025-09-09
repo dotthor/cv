@@ -1,9 +1,8 @@
 # Benito Canfora
 
 **Full-Stack Developer**  
-26 years old (10/98) • Italy  
-dotthor.dev@gmail.com • +39 349 705 0213
-github.com/dotthor
+26 years old (10/98) • Italy • +39 349 705 0213
+dotthor.dev@gmail.com • github.com/dotthor
 
 ---
 
